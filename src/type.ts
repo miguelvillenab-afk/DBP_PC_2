@@ -25,6 +25,7 @@ export interface Producto{
   availability: "DISPONIBLE" | "AGOTADO" | "PRÓXIMAMENTE"
 }
 
+
 export interface ProductNewRq{
   name: string,
   description: string,
@@ -32,5 +33,5 @@ export interface ProductNewRq{
   price: number,
   stock: number,
   imageUrl: string,
-  availability: "DISPONIBLE" | "AGOTADO" | "PRÓXIMAMENTE"
+  availability: string
 }

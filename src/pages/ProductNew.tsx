@@ -1,10 +1,16 @@
 import { useState } from 'react';
-import { useNavigate, Link } from 'react-router-dom';
-import { newProduct } from '../api'; 
+import { useNavigate } from 'react-router-dom';
+import { newProduct } from '../api';
 
 export default function ProductNew(){
   const [formData, setFormData] = useState({
-    name: '', description:'', category: '', price: 0.00, stock:0, imageUrl: '', availability: "",
+    name: '',
+    description:'',
+    category: '',
+    price: 0.00,
+    stock:0,
+    imageUrl: '',
+    availability: "DISPONIBLE",
   });
   
   const [error, setError] = useState('');
@@ -23,7 +29,7 @@ export default function ProductNew(){
     }
 
     try {
-      const response = await newProduct(formData);
+      await newProduct(formData);
       navigate('/dashboard');
       
     } catch (err: any) {
