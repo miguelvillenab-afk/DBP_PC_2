@@ -24,7 +24,7 @@ export const registerUser = async (data: RegisterRq): Promise<AuthRes> => {
 }
 
 export const newProduct = async (data: ProductNewRq): Promise<Producto> => {
-    const response = await api.post<Producto>('/auth/register', data);
+    const response = await api.post<Producto>('/products', data);
     return response.data;
 }
 

@@ -4,6 +4,7 @@ import ProductsDetail from './pages/ProductsDetail'
 import Login from './pages/Login'
 import Products from './pages/Products'
 import Register from './pages/Register'
+import ProductNew from './pages/ProductNew'
 function App() {
   const isAuth = !!localStorage.getItem('token');
   return (
@@ -14,7 +15,7 @@ function App() {
         <Route path='/login' element={<Login/>}/>
         <Route path='/register' element={<Register/>}/>
         <Route path='/dashboard' element={<Products/>}/>
-        <Route path='/products/new'/>
+        <Route path='/products/new' element={<ProductNew/>}/>
         <Route path='/products/:id' element={<ProductsDetail/>}/>
       </Routes>
     </Router>
