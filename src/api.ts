@@ -1,5 +1,5 @@
 import axios from 'axios'
-import type { AuthRes, LoginRq, RegisterRq } from './type';
+import type { AuthRes, LoginRq, ProductNewRq, Producto, RegisterRq } from './type';
 
 const api = axios.create({
     baseURL: import.meta.env.VITE_API_URL
@@ -20,6 +20,11 @@ export const loginUser = async (data: LoginRq): Promise<AuthRes> => {
 
 export const registerUser = async (data: RegisterRq): Promise<AuthRes> => {
     const response = await api.post<AuthRes>('/auth/register', data);
+    return response.data;
+}
+
+export const newProduct = async (data: ProductNewRq): Promise<Producto> => {
+    const response = await api.post<Producto>('/auth/register', data);
     return response.data;
 }
 

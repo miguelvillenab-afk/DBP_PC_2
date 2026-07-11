@@ -19,8 +19,18 @@ export interface Producto{
   name: string,
   description: string,
   category: string,
-  price: 0.1,
-  stock: 0,
+  price: number,
+  stock: number,
   imageUrl: string,
-  availability: "DISPONIBLE"
+  availability: "DISPONIBLE" | "AGOTADO" | "PRÓXIMAMENTE"
+}
+
+export interface ProductNewRq{
+  name: string,
+  description: string,
+  category: string,
+  price: number,
+  stock: number,
+  imageUrl: string,
+  availability: "DISPONIBLE" | "AGOTADO" | "PRÓXIMAMENTE"
 }
