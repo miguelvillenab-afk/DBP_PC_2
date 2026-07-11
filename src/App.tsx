@@ -13,7 +13,7 @@ function App() {
         <Route path="/" element={isAuth ? <Navigate to="/products" replace/> : <Navigate to="/login" replace/>}/>
         <Route path='/login' element={<Login/>}/>
         <Route path='/register' element={<Register/>}/>
-        <Route path='/products' element={<Products/>}/>
+        <Route path='/dashboard' element={<Products/>}/>
         <Route path='/products/new'/>
         <Route path='/products/:id' element={<ProductsDetail/>}/>
       </Routes>

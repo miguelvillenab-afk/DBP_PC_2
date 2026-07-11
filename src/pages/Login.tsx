@@ -26,7 +26,7 @@ export default function Login() {
     try {
       const data = await loginUser(formData);
       localStorage.setItem('token', data.token);
-      navigate('/products');
+      navigate('/dashboard');
       
     } catch (err: any) {
       if (err.response && err.response.status === 401) {

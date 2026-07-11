@@ -28,7 +28,7 @@ export default function Register() {
     try {
       const data = await registerUser(formData);
       localStorage.setItem('token', data.token);
-      navigate('/products');
+      navigate('/dashboard');
       
     } catch (err: any) {
       setError("Ocurrio un Error inesperado")
